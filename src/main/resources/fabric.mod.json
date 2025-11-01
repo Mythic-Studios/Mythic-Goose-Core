@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "mgc",
+	"version": "${version}",
+	"name": "Mythic Goose Core (Public Edition)",
+	"description": "An API/Core mod for any current & future mods.",
+	"authors": [
+		"Mythic Goose Studios"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/mgc/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"org.mythicgoose.mgc.MythicGooseCore"
+		],
+		"client": [
+			"org.mythicgoose.mgc.MythicGooseCoreClient"
+		],
+		"fabric-datagen": [
+			"org.mythicgoose.mgc.MythicGooseCoreDataGenerator"
+		]
+	},
+	"mixins": [
+		"mgc.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.3",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
